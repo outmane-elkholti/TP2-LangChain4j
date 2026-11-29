@@ -15,8 +15,25 @@ public class Test1 {
                 .temperature(0.7)
                 .build();
 
+        /* Tes1
         String reponse = modele.chat("Quelle est la capitale du Maroc ?");
 
         System.out.println(reponse);
+        */
+
+        /* Test2
+        String reponse = modele.chat("Quelle heure est-il actuellement ?");
+
+        System.out.println(reponse);
+        */
+
+        //Test3
+        String reponse1 = modele.chat("Bonjour, je m'appelle Outmane EL KHOLTI.");
+        System.out.println(reponse1);
+
+        String reponse2 = modele.chat("Quel est mon nom ?");
+        System.out.println(reponse2);
+
+
     }
 }
